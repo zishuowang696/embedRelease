@@ -1,1 +1,14 @@
-[{"version": "1.0", "tag": "v1.0", "apk": "EmbedLab_v1.0.apk", "force": false}]
+[
+  {
+    "version": "1.0",
+    "tag": "v1.0",
+    "apk": "EmbedLab_v1.0.apk",
+    "force": false
+  },
+  {
+    "version": "1.0",
+    "tag": "v1.0",
+    "apk": "EmbedLab_v1.0.apk",
+    "force": false
+  }
+]
